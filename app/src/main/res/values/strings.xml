@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">MyApp</string>
+
+    <string name="instruction_text">Uzmini skaitli no 1 līdz 10!</string>
+
+    <string name="input_hint">Ievadi skaitli</string>
+    
+    <string name="guess_button">Minēt!</string>
+
+
+    <!-- guess messages -->
+    <string name="empty_input">Lūdzu, ievadi skaitli!</string>
+
+    <string name="out_of_range">Lūdzu, ievadi skaitli no 1 līdz 10!</string>
+
+    <string name="correct_guess">Pareizi! Tu uzminēji skaitli!</string>
+
+    <string name="too_low">Pārāk maz! Mēģini lielāku skaitli</string>
+
+    <string name="too_high">Pārāk liels! Mēģini mazāku skaitli</string>
+    
+</resources>
